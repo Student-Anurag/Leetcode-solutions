@@ -165,6 +165,7 @@ Here are my leetcode solutions topicwise
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3983-subsequence-after-one-replacement](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
@@ -275,6 +276,7 @@ Here are my leetcode solutions topicwise
 | [1048-longest-string-chain](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [2000-reverse-prefix-of-word](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
