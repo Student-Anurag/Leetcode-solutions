@@ -37,6 +37,7 @@ Here are my leetcode solutions topicwise
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -96,6 +97,7 @@ Here are my leetcode solutions topicwise
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1992-find-all-groups-of-farmland](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Math
 |  |
@@ -310,6 +312,7 @@ Here are my leetcode solutions topicwise
 | [0064-minimum-path-sum](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Linked List
 |  |
@@ -339,6 +342,7 @@ Here are my leetcode solutions topicwise
 | [0814-binary-tree-pruning](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0814-binary-tree-pruning) |
 | [1110-delete-nodes-and-return-forest](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1992-find-all-groups-of-farmland](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Union-Find
 |  |
