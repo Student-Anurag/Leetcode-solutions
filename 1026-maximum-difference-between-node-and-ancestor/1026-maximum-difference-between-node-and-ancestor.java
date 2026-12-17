@@ -1,21 +1,15 @@
 class Solution {
-    private int maxDiff = -1;
-    public void maxDiffUtil(TreeNode root, TreeNode child) {
-        if(root == null || child == null) return;
-        maxDiff = Math.max(maxDiff, Math.abs(root.val - child.val));
-        maxDiffUtil(root, child.left);
-        maxDiffUtil(root, child.right);
-    }
-    public void findMaxDiff(TreeNode root) {
-        if(root == null) return;
-        maxDiffUtil(root, root.left);
-        maxDiffUtil(root, root.right);
-        findMaxDiff(root.left);
-        findMaxDiff(root.right);
+    public int findMaxDiff(TreeNode root, int minV, int maxV) {
+        if(root == null) {
+            return Math.abs(minV - maxV);
+        }
+        minV = Math.min(minV, root.val);
+        maxV = Math.max(maxV, root.val);
+        int l = findMaxDiff(root.left, minV, maxV);
+        int r = findMaxDiff(root.right, minV, maxV);
+        return Math.max(l, r);
     }
     public int maxAncestorDiff(TreeNode root) {
-        maxDiff = -1;
-        findMaxDiff(root);
-        return maxDiff;
+        return findMaxDiff(root, root.val, root.val);
     }
 }
