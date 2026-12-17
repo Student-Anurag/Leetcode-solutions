@@ -346,6 +346,7 @@ Here are my leetcode solutions topicwise
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Union-Find
@@ -433,6 +434,7 @@ Here are my leetcode solutions topicwise
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -447,6 +449,7 @@ Here are my leetcode solutions topicwise
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
