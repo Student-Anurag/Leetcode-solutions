@@ -107,6 +107,7 @@ Here are my leetcode solutions topicwise
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0486-predict-the-winner) |
@@ -479,4 +480,8 @@ Here are my leetcode solutions topicwise
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
