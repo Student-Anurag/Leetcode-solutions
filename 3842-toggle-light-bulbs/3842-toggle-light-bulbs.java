@@ -3,12 +3,12 @@ class Solution {
         int n = bulbs.size();
         List<Integer> res = new ArrayList<>();
         Set<Integer> set = new HashSet<>();
-        for(int i=0; i<n; i++) {
-            if(! set.contains(bulbs.get(i))) {
-                set.add(bulbs.get(i));
+        for(int ele : bulbs) {
+            if(! set.contains(ele)) {
+                set.add(ele);
             }
             else {
-                set.remove(bulbs.get(i));
+                set.remove(ele);
             }
         }
         for(int x : set) {
