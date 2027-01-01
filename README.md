@@ -253,6 +253,7 @@ Here are my leetcode solutions topicwise
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Longest Increasing Subsequence
@@ -493,4 +494,8 @@ Here are my leetcode solutions topicwise
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Student-Anurag/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
